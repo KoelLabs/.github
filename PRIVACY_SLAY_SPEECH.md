@@ -1,6 +1,6 @@
 # Slay Speech Privacy Policy
 
-**Effective date: October 19, 2026.**
+**Effective date: November 21, 2026.**
 
 Slay Speech helps you practice English using lessons, pronunciation feedback, AI conversations, and, if you enable it, speech from your day. This policy explains how **Koel Labs LLC** ("Koel Labs," "we," or "us") handles personal information in the Slay Speech mobile app, **Koel Companion**, the Daily Speaking Inbox, and related services that link here (the **Service**).
 
