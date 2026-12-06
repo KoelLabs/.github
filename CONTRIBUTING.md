@@ -26,11 +26,11 @@ First check our [FAQ](#faq). If your question is not answered there, post your q
 
 ## How Can I Contribute?
 ### Determine the relevant repository
-Koel Labs has a couple of different repositories. Each contains a CONTRIBUTING.md with subproject specific instructions and a DEVELOPMENT.md for instructions for how to setup local development.
+Koel Labs maintains several public repositories. For development setup and repository-specific contribution instructions, see the relevant repository's CONTRIBUTING.md and DEVELOPMENT.md.
 
 - If you would like to contribute to the machine learning aspects (training code, dataset pre-processing and collection, evaluation), checkout the [ML repo](https://github.com/KoelLabs/ML).
-- If you would like to contribute to the UX/UI and web application, checkout the [webapp repo](https://github.com/KoelLabs/webapp).
-- If you would like to optimize the way we run inference or the algorithms we use to provide feedback, checkout the [server repo](https://github.com/KoelLabs/server). Most likely, you'll want to run it with the webapp repo, so it is recommended to start there instead.
+- If you would like to contribute to our public website, checkout the [koellabs.com repo](https://github.com/KoelLabs/koellabs.com). Speech practice and account features now live in [Slay Speech](https://slayspeech.com); for app feedback or bug reports, contact info@koellabs.com.
+- If you would like to optimize the way we run inference or the algorithms we use to provide feedback, checkout the [server repo](https://github.com/KoelLabs/server). Follow its [development instructions](https://github.com/KoelLabs/server/blob/main/DEVELOPMENT.md) to run the server locally.
 
 ### Reporting Bugs
 
@@ -78,7 +78,7 @@ Otherwise, open a new issue using the following template:
 
 **Configuration and environment:**
 
-- Using the hosted version on koellabs.com or running locally with docker or running locally without docker
+- Affected project and environment (hosted website, local development with or without Docker, or Slay Speech app version and platform, as applicable)
 - Name and version of the OS you're using
 - Name and version of the browser you're using
 
